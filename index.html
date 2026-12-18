@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Book Plagiarism</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body{background:#1e293b;font-family:Georgia,serif;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:20px}
+.book{width:90vw;max-width:800px;height:550px;position:relative;perspective:2000px}
+.page{position:absolute;width:100%;height:100%;background:#fffdf5;border-radius:10px;padding:40px;box-shadow:0 10px 30px rgba(0,0,0,.5);display:none;overflow-y:auto}
+.page.active{display:block;animation:flip .6s ease}
+@keyframes flip{from{transform:rotateY(-90deg);opacity:0}to{transform:rotateY(0);opacity:1}}
+.cover{background:linear-gradient(135deg,#dc2626,#7f1d1d);color:white;text-align:center;display:none;flex-direction:column;justify-content:center}
+.cover.active{display:flex}
+h1{font-size:3rem;font-weight:bold} h2{color:#dc2626;border-bottom:3px solid #dc2626;padding-bottom:10px;margin-bottom:20px}
+p,li{font-size:1.05rem;line-height:1.8;text-align:justify}
+.btn-nav{margin:20px 5px;padding:10px 30px;border-radius:50px;font-weight:bold}
+.page-num{text-align:center;color:#888;margin-top:20px;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<div class="book" id="book">
+  <!-- COVER -->
+  <div class="page cover active">
+    <p class="text-center">E-BOOK EDUKASI</p>
+    <h1>PLAGIARISM</h1>
+    <h4>Memahami, Menghindari, dan Menghargai Karya Orang Lain</h4>
+    <hr class="border-white">
+    <p class="text-center">Disusun untuk Tugas Pembelajaran<br><b>Nama: [Ganti Nama Kamu]</b></p>
+  </div>
+
+  <!-- BAB 1 -->
+  <div class="page">
+    <h2>Bab 1: Apa Itu Plagiarisme?</h2>
+    <p>Plagiarisme adalah tindakan mengambil karya, ide, tulisan, atau gagasan orang lain dan mengakuinya sebagai karya sendiri tanpa menyebutkan sumbernya.</p>
+    <p>Kata plagiarisme berasal dari bahasa Latin <i>plagiarius</i> yang berarti penculik. Jadi, plagiat sama seperti menculik karya orang lain.</p>
+    <p>Di era digital, plagiarisme sangat mudah terjadi karena copy-paste dari internet, ChatGPT, atau teman hanya butuh beberapa detik. Namun, kemudahan itu tidak membuat plagiarisme menjadi benar.</p>
+    <div class="page-num">- 1 -</div>
+  </div>
+
+  <!-- BAB 2 -->
+  <div class="page">
+    <h2>Bab 2: Jenis-Jenis Plagiarisme</h2>
+    <ul>
+      <li><b>Plagiarisme Langsung:</b> Menyalin kata per kata tanpa tanda kutip.</li>
+      <li><b>Self-Plagiarism:</b> Mengumpulkan tugas lama sendiri untuk tugas baru.</li>
+      <li><b>Mosaic Plagiarism:</b> Menggabungkan kalimat dari banyak sumber tanpa sitasi.</li>
+      <li><b>Accidental Plagiarism:</b> Lupa menulis sumber karena tidak sengaja.</li>
+      <li><b>Plagiarisme Ide:</b> Mengambil ide orang lain dan mengaku ide sendiri.</li>
+    </ul>
+    <div class="page-num">- 2 -</div>
+  </div>
+
+  <!-- BAB 3 -->
+  <div class="page">
+    <h2>Bab 3: Dampak Plagiarisme</h2>
+    <p>Plagiarisme bukan hanya soal nilai. Dampaknya bisa sangat serius:</p>
+    <ul>
+      <li>Nilai tugas menjadi nol atau tidak lulus mata pelajaran.</li>
+      <li>Kehilangan kepercayaan dari guru dan teman.</li>
+      <li>Dikeluarkan dari sekolah atau universitas.</li>
+      <li>Merugikan penulis asli yang sudah bekerja keras.</li>
+      <li>Membuat kita tidak belajar dan tidak berkembang.</li>
+    </ul>
+    <div class="page-num">- 3 -</div>
+  </div>
+
+  <!-- BAB 4 -->
+  <div class="page">
+    <h2>Bab 4: Cara Menghindari Plagiarisme</h2>
+    <ul>
+      <li><b>Parafrase:</b> Tulis ulang dengan bahasa sendiri.</li>
+      <li><b>Sitasi:</b> Selalu tulis sumbernya, contoh: (Kemendikbud, 2024).</li>
+      <li><b>Tanda Kutip:</b> Gunakan "..." jika menyalin persis.</li>
+      <li><b>Daftar Pustaka:</b> Cantumkan semua sumber di akhir.</li>
+      <li><b>Jujur:</b> Jika menggunakan AI, gunakan untuk belajar, bukan copy mentah-mentah.</li>
+    </ul>
+    <div class="page-num">- 4 -</div>
+  </div>
+
+  <!-- PENUTUP -->
+  <div class="page">
+    <h2>Penutup</h2>
+    <p>Menghargai karya orang lain adalah tanda kita menghargai diri sendiri. Karya yang jujur, meskipun sederhana, jauh lebih berharga daripada karya bagus hasil plagiat.</p>
+    <p><b>"Originalitas adalah keberanian untuk menjadi diri sendiri."</b></p>
+    <h5 class="mt-4">Daftar Pustaka</h5>
+    <p style="font-size:.9rem">Kemendikbud. (2024). <i>Panduan Integritas Akademik.</i><br>Turnitin. (2023). <i>Types of Plagiarism.</i></p>
+    <div class="page-num">- 5 -</div>
+  </div>
+</div>
+
+<div>
+  <button class="btn btn-light btn-nav" onclick="prev()">⬅ Sebelumnya</button>
+  <span id="info" class="text-white fw-bold"></span>
+  <button class="btn btn-danger btn-nav" onclick="next()">Selanjutnya ➡</button>
+</div>
+
+<script>
+let pages=document.querySelectorAll('.page'),i=0;
+function show(){pages.forEach(p=>p.classList.remove('active'));pages[i].classList.add('active');document.getElementById('info').innerText=(i+1)+' / '+pages.length}
+function next(){if(i<pages.length-1)i++;show()}
+function prev(){if(i>0)i--;show()}
+show();
+</script>
+</body>
+</html>
